@@ -60,3 +60,6 @@ A minimal implementation of a **Retrieval-Augmented Generation (RAG)** model for
 * Start experimenting with question answering using the RAG model.
 
 ---
+
+## 🚀 Run the FastAPI server
+$ uvicorn main:app --reload --host 0.0.0.0 --port 5000
