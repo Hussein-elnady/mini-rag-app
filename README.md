@@ -127,4 +127,7 @@ A minimal implementation of a **Retrieval-Augmented Generation (RAG)** model for
 ---
 
 ## 🚀 Run the FastAPI server
-$ uvicorn main:app --reload --host 0.0.0.0 --port 5000
+
+```bash
+uvicorn main:app --reload --host 0.0.0.0 --port 7000
+```
